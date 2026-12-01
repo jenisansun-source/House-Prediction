@@ -1,19 +1,19 @@
 # House-Price-Prediction-Using-Linear-Regression-
-# 🏠 House Price Prediction Using Linear Regression
+#  House Price Prediction Using Linear Regression
 
-## 📌 Project Overview
+##  Project Overview
 
 This project aims to predict **house prices** using the **Linear Regression** algorithm. By analyzing key numerical features from a housing dataset, we build a predictive model that estimates the price of a house based on its characteristics. This project offers hands-on experience in one of the most foundational algorithms in machine learning.
 
 ---
 
-## 🎯 Objective
+## Objective
 
 To develop and evaluate a **regression model** that can accurately predict housing prices using relevant features such as area, number of rooms, location score, etc.
 
 ---
 
-## 📂 Dataset
+##  Dataset
 
 - **Source**: [Kaggle Housing Dataset](https://www.kaggle.com/datasets) *(Replace with actual dataset URL if available)*
 - **Attributes** (example):  
@@ -26,7 +26,7 @@ To develop and evaluate a **regression model** that can accurately predict housi
 
 ---
 
-## 🛠️ Tools & Technologies Used
+##  Tools & Technologies Used
 
 - **Python**
 - **Pandas** – for data handling  
@@ -36,7 +36,7 @@ To develop and evaluate a **regression model** that can accurately predict housi
 
 ---
 
-## 🔍 Project Workflow
+##  Project Workflow
 
 ### 1. Data Exploration & Cleaning
 - Loaded dataset using Pandas
@@ -61,7 +61,7 @@ To develop and evaluate a **regression model** that can accurately predict housi
 
 ---
 
-## 📊 Results & Insights
+##  Results & Insights
 
 - The model performed well on the test data with acceptable error margins
 - Features such as **location**, **area**, and **bedroom count** had significant impact
@@ -69,7 +69,7 @@ To develop and evaluate a **regression model** that can accurately predict housi
 
 ---
 
-## 🧠 Learning Outcomes
+## Learning Outcomes
 
 - Gained practical understanding of **Linear Regression**
 - Learned how to **prepare data** for modeling
@@ -78,5 +78,5 @@ To develop and evaluate a **regression model** that can accurately predict housi
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
